@@ -1,0 +1,13 @@
+# pan_tilt_tracker.py için gerekli Python paketleri
+# Kurulum:
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Not: Kodda cv2.imshow() / cv2.waitKey() kullanıldığı için GUI destekli
+# "opencv-python" seçildi (opencv-python-headless sürümünde pencere açılmaz).
+# time ve logging Python standart kütüphanesindedir; ayrıca kurulum gerekmez.
+
+opencv-python>=4.5
+numpy>=1.20
+pyserial>=3.5
